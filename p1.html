@@ -1,0 +1,339 @@
+ <html>
+    <head>
+        <!-- internal styling -->
+        <style>
+            h1{
+                color: blue;
+            }
+            p{
+                color: black;
+            }
+            table, th, td, tr{
+              border: 1px solid black;
+              border-collapse: collapse;
+            }
+            td{
+              text-align: center;
+            }
+            th,td{
+              padding: 20px;
+            }
+            .sample1{
+color: red
+            }
+            .sample2{
+              background-color: cyan;
+            }
+            #id1{
+              color:blueviolet;
+              background-color: red;
+              border: 1px solid black;
+              padding: 10px;
+            }
+            *{
+              border: 2px;      
+            }
+            
+        </style>
+        <!-- external styling -->
+         <link href="style.css" rel="stylesheet">
+         <link href="mystyle.css" rel="stylesheet">
+         <link href="anotherstylepage.css" rel="stylesheet">
+         
+    </head>
+    <body>
+
+
+
+      <div id="header">
+
+      </div>
+      <header>
+
+      </header>
+      <audio controls>
+        <source src="c:\Users\subha\Downloads\Sun Saathiya-320kbps.mp3" type="audio/ogg">
+      </audio>
+
+      <video width="320" height="240" controls>
+
+        <source src="c:\Users\subha\Downloads\sample-1.mp4" type="video/mp4">
+      </video>
+
+      <!--Types of block level element and inline element-->
+
+<!--block tag / inline tag-->
+
+
+<!--Form- -->
+
+<form>
+  <label>Enter Firstname</label>
+  <input type="text" name="fname" maxlength="10" >
+  <br>
+    <label>Enter Lastname</label>
+      <input type="text" name="lname" class="lname" id="lastname">
+<br>
+<label>Enter EmailID</label>
+      <input type="email" name="email" disabled>
+      <br>
+      <label>Enter Contact no</label>
+      <input type="number" name="contactno">
+      <br>
+      <label>Comments</label>
+      <textarea rows="10" cols="20"></textarea>
+      <br>
+      <label>Select Gender</label>
+      <input type="radio" name="Male">
+      <label>Male</label>
+      <br>
+
+      <input type="radio" name="Female">
+      <label>Female</label>
+      <br>
+      <label>Select course</label>
+      <br>
+      <select>
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="Javascript">Javascript</option>
+        <option value="React">React</option>
+      </select>
+      <br>
+      <label>Date of birth</label>
+      <input type="date">
+      <label>Select Country</label>
+      <input list="country">
+      <datalist id="country">
+        <option value="India"></option>
+                <option value="USA"></option>
+                        <option value="England"></option>
+                                <option value="French"></option>
+      
+
+
+      </datalist>
+      <br>
+      <label>select course</label>
+      <br>
+      <input type="checkbox" name="html">
+      <label>HTML</label>
+      <br>
+      <input type="checkbox" name="css">
+      <label>CSS</label>
+      <br>
+      <input type="checkbox" name="javascript">
+      <label>Javascript</label>
+      <br>
+      <input type="checkbox" name="react">
+      <label>React</label>
+<br>
+
+      <button>Login</button>
+      <input type="submit">
+      
+
+  
+</form>
+
+
+
+      <!--Attributes
+      1.class      . should be used,    can be re-used
+      2.id          # should be used   1.should be unique, can't be treused   -->
+
+<!--displaying one html page inside another html page-->
+      <iframe src="demo.html" width="500px" height="300px"></iframe>
+
+      <!--types of path
+      1.Relative
+      2. aabsolute-->
+
+
+      <!--relative-->
+
+      <div class="header">
+        </div>
+        <div id="footer">
+
+      </div>
+      <header></header>
+      <footer></footer>
+      <nav></nav>
+      <main></main>
+      <aside></aside>
+      <figcaption></figcaption>
+      <div style="background-color: rebeccapurple;">
+<img src="c:\Users\subha\Downloads\Swiggy-Logo.png" width="200px" height="300px">
+
+<!--absolute path-->
+
+<img src="https://tse4.mm.bing.net/th/id/OIP.0s6ZOxZebZOlUvFUGlt3QQHaEK?pid=Api&P=0&h=180">
+<div>
+<!--marque tag- used to move the text-->
+<marquee>Welcome guys have a nice day</marquee>
+
+<!--semantic tags-->
+<div>Container</div>
+</div>
+      <h1>H<sub>2</sub>O</h1>
+      <h1>4<sup>2</sup></h1>
+
+      <p>Lorem<b> Ipsum is simply dummy text of the printing and typesetting</b> industry.</p>
+      <p>Lorem <strong>Ipsum is simply dummy text of the printing and typesetting</strong> industry.</p>
+      <p>Lorem <i>Ipsum is simply dummy text of the printing and typesetting</i> industry.</p>
+      <p>Lorem <em>Ipsum is simply dummy text of the printing and typesetting</em> industry.</p>
+      <p>Lorem <mark>Ipsum is simply dummy text of the printing and typesetting</mark> industry.</p>
+      <p>Lorem <small>Ipsum is simply dummy text of the printing and typesetting</small> industry.</p>
+      <p>Lorem <del>Ipsum is simply dummy text of the printing and typesetting</del> industry.</p>
+      <p>Lorem <ins>Ipsum is simply dummy text of the printing and typesetting</ins> industry.</p>
+
+      <h1 class="sample1 sample2">Good Morning</h1>
+      <h1 class="sample2 sample1">Good Night</h1>
+      <h2 id = "id1">Hello eyeryone</h2>
+      <table  style= "width: 100%;"> 
+        <tr>
+       
+          <th>S.no</th>
+          <th>date</th>
+          <th>name</th>
+          <th>Age</th>
+          </tr>
+        
+        
+         <tr>
+          
+          <td>1</td>
+          <td>9 Jul</td>
+          <td>Subhash</td>
+          <td>24</td>
+          </tr>
+       
+        
+         
+          <tr>
+          <td>2</td>
+          <td>12 Jul</td>
+          <td>Xavier</td>
+          <td>21</td>
+          </tr>
+       
+        
+         
+          <tr>
+          <td>3</td>
+          <td>15 Jul</td>
+          <td>Prem</td>
+          <td>25</td>
+          </tr>
+        
+        
+         
+          <tr>
+          <td>4</td>
+          <td>10 Jan</td>
+          <td>lara</td>
+          <td>22</td>
+          </tr>
+        </table>
+      
+        <!-- inline styling -->
+        <h1>Good Morning</h1>
+        <h2 style="background-color: cyan">World</h2>
+        
+        <h3 style="color: red; background-color: cyan">Google </h3>
+        <h4>Hello</h4>
+        <h5>Ok google</h5>
+        <h6>Play Some Songs</h6>
+        <p style="color: black;">Lorem ipsum dolor sit amet consectetur adipisicing elit.<br> Illum alias amet, magni non quia at ex, maiores vero exercitationem officiis reiciendis. Inventore, repellat praesentium delectus obcaecati dolore non blanditiis nam!</p>
+        <hr>
+
+        <!-- tags without closing tag - Empty tags -->
+
+        <!-- attributs - its gives additional information src, width, height, alt -->
+        <img src="https://tse4.mm.bing.net/th/id/OIP.D6P-BO32wCApcPIIjt6p5wHaHa?pid=Api&P=0&h=180" width="500px" height="300px" alt="Not Found"> 
+        <!-- anchor href target='_self', '_blank'-->
+        <a href="http://www.google.com" target="_blank">Google</a>
+
+
+
+
+
+        
+
+        <!-- types of list in html -->
+         <!-- 2 types of list - ordered list and unordered list  -->
+          <!-- li - list item -->
+           <!-- ol - number, lower and upper alphabets
+           lower and upper roman number -->
+          <ol type="1">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ol>
+
+          <ol type="A">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ol>
+
+          <ol type="a">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ol>
+
+          <ol type="i">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ol>
+
+          <ol type="I">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ol>
+
+          <!-- ul - disc, square, circle, none -->
+          <ul type="disc">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ul>
+
+          <ul type="square">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ul>
+
+          <ul type="circle">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ul>
+
+          <ul type="none">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ul>
+
+    <!-- types of styling -->
+     <!-- 3 different ways -->
+      <!-- 1. Inline
+      2. Internal
+      3. External -->
+    </body>
+</html>

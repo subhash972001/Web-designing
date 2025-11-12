@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    nav{
+      background-color:red;
+      color: white;
+      position: sticky;
+
+      top: 0;
+    }
+  </style>
+ 
+</head>
+<body>
+<h1>Hello website</h1>
+<p id="p01"></p>
+<input type="text" id="demo">
+<button onclick="sample()">Exception handling</button>
+<button onclick="goToReg()">Register</button>
+<a href="path">Register</a>
+<button onclick="timeout()">Call Set Time out</button>
+<button onclick="stop()">Stop</button>
+
+<div id="div1">
+    <p id="p1">This is a paragraph</p>
+    <p id="p2">This is another paragraph</p>  // here we crete statically
+</div>
+  <script>
+    //we can create, remove, replace, add elements dynamically in js
+var para = document.createElement("p")   //<p></p>
+var node = document.createTextNode("This iis new paragraph") //This is new paragraph
+para.appendChild(node)    //<p> This is new paragraph</p>
+
+
+var ele = document.getElementById('div1')
+
+var child = document.getElementById('p2')
+ele.replaceChild(para, child)
+child.remove()
+//ele.appendChild(para)
+
+
+
+
+ //set time out
+ function  timeout(){
+    setTimeout(() =>{
+        // only once it will be called
+console.log("Happy Birthday")
+    }, 2000)
+ }
+ var stopIt;
+ function Interval(){
+ stopIt = setInterval(() =>{
+    //it will be called after every interval
+console.log("hello....")
+}, 2000)
+ }
+ function stop(){
+    clearInterval(stopIt)
+ }  //to stop the interval
+</script>
+ 
+ 
+</body>
+</html>
+

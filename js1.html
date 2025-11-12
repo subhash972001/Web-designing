@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    nav{
+      background-color: red;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+
+  </style>
+  <!--internal scripting-->
+
+ <script>
+    function changeContent(){
+        document.getElementById('demo').innerHTML='Good morning';
+        document.getElementById('demo').style.color = 'red';
+        document.getElementById('demo').style.backgroundColor= 'cyan';
+        document.getElementById('demo').id = 'demo123'
+        document.getElementById('image').src = '"C:\Users\subha\OneDrive\Pictures\wp9713910-yamaha-r1-desktop-wallpapers.jpg"'
+    }
+    function add(){
+        console.log(5+2)
+    }
+   
+ </script>
+ <script src="script.js"></script>
+</head>
+<button onclick="changeContent()">Change Content</button>
+<button onclick="changeContent()">Test</button>
+<button onclick="addition()">Add 2 numbers</button>
+
+<body>
+  <h1 id="demo">Hello website</h1>
+  <!--inline scripting-->
+ <!-- <button onclick="document.getElementById('demo').innerHTML='Welcome website'">Change content</button> -->
+
+</body>
+</html>
+
+
+<!-- javascript can be written in 3 ways
+1. inline scripting
+2. internal scripting 
+3. external scripting  -->
+
+<!-- 3 ways we can modify
+1. change content
+2. change style
+3. change attribute -->
+
+<!-- different ways of output, we can see in javascript
+ document.getElementById('demo').innerHTML
+ console.log()
+ windows.alert()
+ document.write()-->
+
+
+ <!--
+ 3 ways we can modify
+ 1.change content
+ 2.change style
+ 3.change attribute
+ -->

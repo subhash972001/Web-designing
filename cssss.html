@@ -1,0 +1,167 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    h1{
+      color: #a966ba;
+      margin: 20px 40px 10px 5px;
+      border: 1px solid black;
+      padding: 30px 50px 5px 1px;
+      outline: 2px solid red;
+      box-shadow: 5px 5px 1px gray;
+    }
+    h2{
+      color: blue;
+      text-align: left;
+      text-decoration: none;
+      text-shadow: 5px 5px 2px rgb(184, 169, 169);
+    }
+    p{
+      text-indent: 30px;
+      word-spacing: 5px;
+      letter-spacing: 3px;
+      line-height: 1;
+      direction: rtl;
+      font-size: 25px;
+      font-weight: bold;
+      font-style: italic;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    .div1{
+      background-image: linear-gradient(left-top, red, blue,white);
+      height: 200px;
+    
+      width: 100px;
+    }
+    .div2{
+      background-image: radial-gradient(red,blue);
+    }
+    div > p{
+      background-color: yellow;   
+    }
+    .class1 > h2{
+      color: red;
+    }
+    a:link{
+      color: red;  // pseudo slector
+    }
+    a:visited{
+      color:green;
+    }
+    a:hover{
+      color: hotpink;
+    }
+    a:active{
+      color: lavender;
+    }
+    //pseudo element
+    P::first-letter{
+      font-size: 50px;
+      color: red;
+
+    }
+    p::first-line{
+      background-color:red;
+    }
+    P::selection{
+      background-color: yellow;
+    }
+    attselectr
+    a[target]{
+      background-color: blue;
+    }
+  </style>
+  <!-- Box model -->
+       >direct child
+
+  <!-- hex decimal format -->
+  <!-- #rrggbb -->
+  <!-- 00 - ff -->
+   <!-- 10 - A
+   11 - B
+   12 - C
+   13 - D
+   14 - E
+   15 - F -->
+
+  <!-- max value 255
+  min value 0 -->
+  <!-- alpha - 0 - 1 -->
+  <!-- rgba - red green blue-alpha -->
+   
+
+   
+
+<body>
+  <div>
+    <h2 class="class1">Line height, right, text shadow, box shadow. So are you guys clear about all the properties? Any doubts, questions you have?
+@2 0 minutes 33 seconds
+Anyone. Why others are silent?</h2>
+  </div>
+  <div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  <nav><p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p></nav>
+  </div>
+  <div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+  <div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+  <div>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+  </div>
+  <div>
+  <a href="http://www.google.com" target="_blank">Google</a>
+  <a href="http://www.amazon.com" target="_blank">amazon</a>
+
+</div>
+ </body>
+ </head>
+</html>
+
+<!-- outline-offset - space will be created between border and outline -->
+<!--
+simple selector, .class, #id
+combinator selector- 
+
+1.Descendent selectors -space
+2.child selectors >
+3.Adjacent sibling selectors +
+4. General sibling selectors ~
+5. Attribute selectors a[]
+6.Psuedo selectors :
+7.pseudo element ::
+
+-->
+
+<!-- 1px - all 4 sides same width -->
+<!-- 1px 4px - (top bottom) - (right, left) -->
+<!-- 1px 4px 9px - (top) (left right) (bottom) -->
+<!-- 1px 2px 3px 4px = top right bottom left -->
+
+<!-- border-width: 2px;
+border-style: solid;
+border-color: red;
+
+outline-width: 2px;
+outline-style: solid;
+outline-color: red;
+
+shortcut: border: 2px solid red; -->
+
+<!-- solid
+dotted
+dashed
+double 
+ridge
+groove
+inset
+outset
+none-->

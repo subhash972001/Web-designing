@@ -1,0 +1,299 @@
+<html>
+    <head>
+      <title>My Web App</title>
+        <!-- external styling -->
+        <link href="style.css" rel="stylesheet">
+         <link href="mystyle.css" rel="stylesheet">
+         <link href="anotherstylepage.css" rel="stylesheet">
+        <!-- internal styling -->
+        <style>
+          .header{
+
+          }
+            p{
+                color: black;
+            }
+            table, tr, td, th{
+              border: 1px solid black;
+              border-collapse: collapse;
+            }
+            td{
+              text-align: center;
+            }
+            th, td{
+              padding: 20px;
+            }
+            .sample1{
+              color: red;
+            }
+            .sample1, .sample2{
+              color: red;
+            }
+            .sample2{
+              background-color: cyan;
+            }
+            #id1, #id2{
+              color: blueviolet;
+              background-color: red;
+              border: 1px solid black;
+              padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+
+      <form>
+        <label>Enter Firstname</label>
+        <input type="text" name="fname">
+        <br>
+        <label>Enter Lastname</label>
+        <input type="text" name="lname" class="lname" id="lastname">
+        <br>
+        <label>Enter EmailID</label>
+        <input type="email" name="email">
+        <br>
+        <label>Enter Contact no</label>
+        <input type="number" name="contactno">
+        <br>
+        <label>Comments </label>
+        <textarea rows="10" cols="20"></textarea>
+        <br>
+        <label>Select Gender</label> <br>
+        <input type="radio" name="male">
+        <label>Male</label>
+        <br>
+        <input type="radio" name="female">
+        <label>Female</label>
+        <br>
+        <label>Select course</label>
+        <br>
+        <select>
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="javascript">Javascript</option>
+          <option value="react">React</option>
+        </select>
+        <br>
+        <label>select course</label>
+        <br>
+        <input type="checkbox" name="html">
+        <label>HTML</label>
+        <br>
+        <input type="checkbox" name="css">
+        <label>CSS</label>
+        <br>
+        <input type="checkbox" name="javascript">
+        <label>Javascript</label>
+        <br>
+        <input type="checkbox" name="react">
+        <label>React</label>
+
+        <button>Login</button>
+        <input type="submit"> 
+      </form>
+
+      <!-- Types of Block level element and Inline element -->
+
+      <!-- block tag / inline tag -->
+
+      <!-- displaying one html page inside another html page -->
+
+      <iframe src="demo.html" width="500px" height="300px"></iframe>
+
+      <!-- Types of path -->
+       <!-- 2 types of path -->
+        <!-- 1. Absolute path
+        2. Relative path -->
+
+        <!-- container -->
+        <div class="header">
+
+        </div>
+        <div id="footer">
+
+        </div>
+
+        <!-- HTML5 -->
+        <header>
+
+        </header>
+        <footer></footer>
+        <nav></nav>
+        <main></main>
+        <aside></aside>
+        <figcaption></figcaption>
+
+
+
+      
+        <div style="background-color: cyan;">
+
+          <!-- relative -->
+          <img src="img.jpg" width="200px" height="300px">
+
+          <!-- absolute path -->
+          <img src="/Users/pavithrakj/Documents/download.jpeg"> 
+
+        </div>
+
+        <marquee>Welcome guys have a nice day</marquee>
+
+        <!-- Semantic tags -->
+
+        <div>Continer</div>
+
+      <!-- bold, strong, italic, emphasized, marked, small, delete, insert, subscript, superscript -->
+
+      <h1>H<sub>2</sub>O</h1>
+      <h1>4 <sup>2</sup></h1>
+
+      <!-- formatting tags -->
+      <p>Lorem <b>ipsum dolor sit amet consectetur,</b> adipisicing elit.</p>
+      <p>Lorem <strong> dolor sit amet consectetur,</strong> adipisicing elit.</p>
+      <p>Lorem <i>ipsum dolor sit amet consectetur, </i>adipisicing elit.</p>
+      <p>Lorem <em>ipsum dolor sit amet consectetur, </em>adipisicing elit.</p>
+      <p>Lorem <mark>ipsum dolor sit amet consectetur,</mark> adipisicing elit.</p>
+      <p>Lorem <small>ipsum dolor sit amet consectetur,</small> adipisicing elit.</p>
+      <p>Lorem <del>ipsum dolor sit amet consectetur,</del> adipisicing elit.</p>
+      <p>Lorem <ins>ipsum dolor sit amet consectetur,</ins> adipisicing elit.</p>
+
+      <!-- 2 attributs 
+      1. class (.)
+      2. id -->
+        <!-- table -->
+         <h1 class="sample1">Good morning</h1>
+         <h1 class="sample2 sample1">Good night</h1>
+         <h2 id="id1">Hello everyone</h2>
+         <h2 id="id2">Hello everyone welcome</h2>
+
+        <table style="width: 100%;">
+          <tr style="background-color: cyan;">
+            <th>Name</th>
+            <th>Age</th>
+            <th>Company</th>
+          </tr>
+          <tr style="background-color: yellow;">
+            <td>John</td>
+            <td>28</td>
+            <td>Google</td>
+          </tr>
+          <tr>
+            <td>John</td>
+            <td>28</td>
+            <td>Google</td>
+          </tr>
+          <tr>
+            <td>John</td>
+            <td>28</td>
+            <td>Google</td>
+          </tr>
+          <tr>
+            <td>John</td>
+            <td>28</td>
+            <td>Google</td>
+          </tr>
+          <tr>
+            <td>John</td>
+            <td>28</td>
+            <td>Google</td>
+          </tr>
+          <tr>
+            <td>John</td>
+            <td>28</td>
+            <td>Google</td>
+          </tr>
+        </table>
+
+        <!-- inline styling -->
+        <h1>Good Morning</h1>
+        <h2 style="background-color: cyan">Good Morning</h2>
+        <h3 style="color: red; background-color: cyan">Good Morning</h3>
+        <h4>Good Morning</h4>
+        <h5>Good Morning</h5>
+        <h6>Good Morning</h6>
+        <p style="color: black;">Lorem ipsum dolor sit amet consectetur adipisicing elit.<br> Illum alias amet, magni non quia at ex, maiores vero exercitationem officiis reiciendis. Inventore, repellat praesentium delectus obcaecati dolore non blanditiis nam!</p>
+        <hr>
+
+        <!-- tags without closing tag - Empty tags -->
+
+        <!-- attributs - its gives additional information src, width, height, alt -->
+        <img src="img1.jpg" width="500px" height="300px" alt="Not Found"> 
+        <!-- anchor href target='_self', '_blank'-->
+        <a href="http://www.swiggy.com" target="_blank">Swiggy</a>
+
+        <!-- types of list in html -->
+         <!-- 2 types of list - ordered list and unordered list  -->
+          <!-- li - list item -->
+           <!-- ol - number, lower and upper alphabets
+           lower and upper roman number -->
+          <ol type="1">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ol>
+
+          <ol type="A">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ol>
+
+          <ol type="a">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ol>
+
+          <ol type="i">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ol>
+
+          <ol type="I">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ol>
+
+          <!-- ul - disc, square, circle, none -->
+          <ul type="disc">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ul>
+
+          <ul type="square">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ul>
+
+          <ul type="circle">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ul>
+
+          <ul type="none">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Javascript</li>
+            <li>React</li>
+          </ul>
+
+    <!-- types of styling -->
+     <!-- 3 different ways -->
+      <!-- 1. Inline
+      2. Internal
+      3. External -->
+    </body>
+</html>
